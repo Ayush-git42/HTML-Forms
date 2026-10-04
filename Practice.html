@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form_Practice</title>
+</head>
+<body>
+    <h1>Form Practice</h1><hr>
+    <h2>Please fill this form for create account on our website:- </h2><hr><br>
+    <form action="Practice.html" method="post" autocomplete="on">
+        <fieldset>
+            <legend><b>Personal Information:-</b></legend>
+        <label for="Fname"><b>First Name:- </b></label>
+        <input type="text" id="Fname" name="Fname" placeholder="Enter Your First Name" required><br><br>
+        <label for="Mname"><b>Middle Name:- </b></label>
+        <input type="text" id="Mname" name="Mname" placeholder="Enter Your Middle Name" ><br><br>
+        <label for="Lname"><b>Last Name:- </b></label>
+        <input type="text" id="Lname" name="Lname" placeholder="Enter Your Last Name" required><br><br>
+        <label for="Mthname"><b>Mother's Name:- </b></label>
+        <input type="text" id="Mthname" name="Mthname" placeholder="Enter Your Mother's Name" required><br><br>
+        <label for="Fthname"><b>Father's Name:- </b></label>
+        <input type="text" id="Fthname" name="Fthname" placeholder="Enter Your Father's Name" required><br><br>
+        <label for="DOB"><b>Date of Birth:- </b></label>
+        <input type="date" id="DOB" name="DOB" ><br><br>
+        </fieldset>
+<label for="Cars">Select a Car:-</label>
+<select name="Cars" id="Cars" >
+    <option value="BMW">BMW</option>
+    <option value="Mercedes" selected>Mercedes</option>
+    <option value="Lamborgini">Lamborghini</option>
+    <option value="Porshe">Porsche</option>
+</select><br><br>
+<textarea name="Address" id="Address" cols="30" rows="10" >Yoooooo</textarea><br><br>
+<input type="range" min="0" max="100"><br><br>
+<input type="search" ><br><br>
+<input type="tel" pattern="[0-9]{3}-[1-9]{2}-[1-9]{2}"
+
+<label for="Class">Enter your Class:</label>
+<input list="class" name="Class" id="Class">
+<datalist id="class">
+    <option value="1st">
+    <option value="2nd">
+    <option value="3rd">
+    <option value="4th">
+        </datalist><br><br>
+       
+<input type="datetime-local" id="datetime" name="datetime"><br><br>
+<input type="file" id="file" name="file"><br><br>
+        <input type="button" onclick="alert('Button clicked!')" value="Testingg">
+        
+    </form>
+    <form action="/action_page.php"
+  oninput="x.value=parseInt(a.value)+parseInt(b.value)">
+  0
+  <input type="range"  id="a" name="a" value="50">
+  100 +
+  <input type="number" id="b" name="b" value="50">
+  =
+  <output name="x" for="a b"></output>
+  <br><br>
+  <input type="submit">
+  <input type="image" src="https://cdn-icons-png.flaticon.com/512/5632/5632356.png" alt="Submit" width="100" height="100" >
+</form>
+</body>
+</html>
